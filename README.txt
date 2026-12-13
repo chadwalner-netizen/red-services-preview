@@ -1,0 +1,1 @@
+Red Services & Solutions V1.3 — standalone homepage prospect preview. Open index.html. All assets local. Illustrative photos are not actual staff. Confirm business claims before publication. Estimate links scroll to contact; final estimate button opens email. No live form. V1.3 updates card buttons, image framing, trust accents and phone prominence.
